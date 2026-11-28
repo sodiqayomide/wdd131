@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Open+Sans:wght@400;600&display=swap');
+
+:root {
+    --primary-color: #123b5d;
+    --secondary-color: #f2b705;
+    --background-color: #f5f7fa;
+    --text-color: #333333;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Open Sans', sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--primary-color);
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+    border-bottom: 5px solid var(--secondary-color);
+}
+
+h1 {
+    font-family: 'Roboto', sans-serif;
+}
+
+main {
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 1rem;
+}
+
+form {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+label,
+legend {
+    display: block;
+    font-weight: 600;
+    margin-top: 1rem;
+}
+
+input[type="text"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 0.8rem;
+    margin-top: 0.4rem;
+    border: 1px solid #777;
+    border-radius: 5px;
+    font: inherit;
+}
+
+fieldset {
+    margin-top: 1.5rem;
+    padding: 1rem;
+    border: 1px solid #999;
+    border-radius: 6px;
+}
+
+fieldset label {
+    display: inline-block;
+    margin: 0.5rem;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    margin: 0.5rem;
+    accent-color: var(--primary-color);
+}
+
+textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+input[type="submit"] {
+    display: block;
+    width: 100%;
+    margin-top: 1.5rem;
+    padding: 0.9rem;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #1b527d;
+}
+
+footer {
+    background-color: var(--primary-color);
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
+
+@media (max-width: 480px) {
+    main {
+        margin: 1rem auto;
+    }
+
+    form {
+        padding: 1rem;
+    }
+}
