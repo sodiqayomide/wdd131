@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Prepare for WAEC, NECO, GCE and JAMB with Instructor Phase Tutorial Center.">
+    <meta name="author" content="Jamiu Sodiq Ayomide">
+
+    <title>Examination Preparation | Instructor Phase Tutorial Center</title>
+
+    <link rel="stylesheet" href="styles/styles.css">
+    <script src="scripts/main.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>IPTC - Instructor Phase Tutorial Center</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="lessons.html">Lessons</a>
+            <a href="exams.html">Examination Preparation</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <h2>Examination Preparation</h2>
+            <p>
+                Prepare effectively for your examinations with
+                simplified lessons, practice questions and
+                educational support.
+            </p>
+        </section>
+
+        <section class="about">
+            <h2>Examinations We Support</h2>
+
+            <h3>WAEC</h3>
+            <p>
+                Prepare for the West African Senior School Certificate
+                Examination with topic-based lessons and practice questions.
+            </p>
+
+            <h3>NECO</h3>
+            <p>
+                Strengthen your understanding of Mathematics and
+                Science subjects through focused revision.
+            </p>
+
+            <h3>GCE</h3>
+            <p>
+                Get ready for your General Certificate Examination
+                with structured learning and examination practice.
+            </p>
+
+            <h3>JAMB UTME</h3>
+            <p>
+                Prepare for the Unified Tertiary Matriculation
+                Examination with syllabus-based lessons and practice.
+            </p>
+        </section>
+
+        <section class="about">
+            <h2>Why Prepare with IPTC?</h2>
+
+            <ul>
+                <li>Simplified Mathematics and Science explanations.</li>
+                <li>Worked examples to improve understanding.</li>
+                <li>Examination-focused practice questions.</li>
+                <li>Guidance on important examination topics.</li>
+                <li>Support for students preparing for external examinations.</li>
+            </ul>
+        </section>
+
+        <section class="about">
+            <h2>Register for Tutorial Classes</h2>
+
+            <p>
+                Complete the form below to express your interest
+                in joining our tutorial classes.
+            </p>
+
+            <form id="registrationForm">
+                <label for="studentName">Full Name:</label>
+                <input type="text" id="studentName" name="studentName"
+                    autocomplete="name" required>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email"
+                    autocomplete="email" required>
+
+                <label for="subject">Select Your Subject:</label>
+                <select id="subject" name="subject" required>
+                    <option value="">Choose a subject</option>
+                    <option value="Mathematics">Mathematics</option>
+                    <option value="Physics">Physics</option>
+                    <option value="Chemistry">Chemistry</option>
+                    <option value="Biology">Biology</option>
+                    <option value="Basic Science">Basic Science</option>
+                </select>
+
+                <label for="examination">Select Examination:</label>
+                <select id="examination" name="examination" required>
+                    <option value="">Choose an examination</option>
+                    <option value="WAEC">WAEC</option>
+                    <option value="NECO">NECO</option>
+                    <option value="GCE">GCE</option>
+                    <option value="JAMB">JAMB UTME</option>
+                </select>
+
+                <button type="submit" class="button">
+                    Submit Registration
+                </button>
+            </form>
+
+            <p id="formMessage" aria-live="polite"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© <span id="currentyear"></span> Instructor Phase Tutorial Center</p>
+        <a href="references.html">References</a>
+    </footer>
+
+</body>
+</html>
